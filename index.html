@@ -215,6 +215,16 @@
             gap: 25px;
         }
 
+		.grid-wide {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		@media (max-width: 768px) {
+			.grid-wide {
+				grid-template-columns: 1fr;
+			}
+		}
+
         .card {
             background: var(--bg-card);
             padding: 30px;
@@ -448,7 +458,7 @@
             </div>
 
             <h3 class="project-category"><i class="fas fa-brain"></i> AI & Machine Learning</h3>
-            <div class="grid">
+            <div class="grid grid-wide">
 			
 			<a href="https://github.com/Brandonsobre301/nse-scheduler-backend/blob/main/docs/estimation-engine/spec.md" target="_blank" style="text-decoration: none; display: block; color: inherit;">
    				 <div class="card">
@@ -482,8 +492,8 @@
 				
             	<a href="https://github.com/Brandonsobre301/Project-Efficient-AI-with-PyTorch" target="_blank" style="text-decoration: none; display: block; color: inherit;">
                     <div class="card">
-						<h3>🧠 Distriuted Training Pipeline for Image Classification</h3>
-						<p class="card-context"> Accelerated deep learning workflows and ensured scalabiltiy for large-scale AI applications through parallel computing.</p>
+						<h3>🧠 Distributed Training Pipeline for Image Classification</h3>
+						<p class="card-context"> Accelerated deep learning workflows and ensured scalability for large-scale AI applications through parallel computing.</p>
 							<div class ="tech-stack">
 							<span class="tag">Python</span>
                             <span class="tag">PyTorch</span>
@@ -502,7 +512,8 @@
            					 <span class="tag">AlloyDB</span>
            					 <span class="tag">MCP Toolbox</span>
           					 <span class="tag">RAG</span>
-            				<span class="tag">Vector Search</span>
+            				<span class="tag">PostgreSQL</span>
+							<span class="tag">Vector Search</span>	 
         				 </div>
                    </div>
 			   </a>
